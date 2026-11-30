@@ -130,7 +130,7 @@ I'll smile and say, It was worth the wait.
 
 | | project | what it does | built with |
 |:-:|---|---|---|
-| 🛡️ | [**ChainGuard**](https://github.com/sreekarsarma55/_ChainGuard_) | runs Syft, cdxgen, Trivy and Grype on your project, merges what they find, ranks it by EPSS and CISA KEV, and passes or fails your build. a CLI, a Docker image and a GitHub Action. watch it block Log4Shell in [**ChainGuard-demo**](https://github.com/sreekarsarma55/ChainGuard-demo). B.Tech capstone with B. Sanjay Ratna, K. Larish Reddy and S. A. Manaswini, guided by Mrs. V. Jyothi | Python · Docker · GitHub Actions |
+| 🛡️ | [**ChainGuard**](https://github.com/sreekarsarma55/_ChainGuard_) | runs Syft, cdxgen, Trivy and Grype on your project, merges what they find, ranks it by EPSS and CISA KEV, and passes or fails your build. a CLI, a Docker image and a GitHub Action. watch it block Log4Shell in [**ChainGuard-demo**](https://github.com/sreekarsarma55/ChainGuard-demo).| Python · Docker · GitHub Actions |
 | 🐦 | [**bird-finder**](https://github.com/sreekarsarma55/bird-finder) | upload a recording and it tells you which birds are singing, with timestamps and spectrograms | Python · Streamlit · TensorFlow Lite (BirdNET) |
 | 🧩 | [**Quiz-Master-V2**](https://github.com/sreekarsarma55/Quiz-Master-V2) | a full quiz platform with an admin side, a user side and background jobs | Vue · Flask · Redis · Celery |
 | ⚡ | [**vercel-deploys**](https://github.com/sreekarsarma55/vercel-deploys) | live FastAPI endpoints, including a working MCP server and a plain-English ledger Q&A | Python · FastAPI · Vercel |
