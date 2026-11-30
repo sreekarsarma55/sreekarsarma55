@@ -18,8 +18,8 @@
 > *i've got one of each, so i make up for it with curiosity and way too many open tabs.*
 
 - studying **CSE** (B.Tech, Mohan Babu University) and **Data Science** (BS, IIT Madras), at the same time
-- deep in the trench with **ChainGuard**, my capstone. it fuses several SBOM generators and vulnerability scanners into one CI/CD security gate
-- - i also build the behind-the-scenes stuff for **[Sahityika](https://sahityika.iitmbs.org)**, the literary society of the IIT Madras BS programme: email templates, a reading-session archive, [website](https://sahityika.iitmbs.org) and other tidy things
+- surfaced from the trench with **[ChainGuard](https://github.com/sreekarsarma55/_ChainGuard_)**, my B.Tech capstone. it fuses several SBOM generators and vulnerability scanners into one CI/CD security gate, and v0.1.0 is out
+- i also build the behind-the-scenes stuff for **[Sahityika](https://sahityika.iitmbs.org)**, the literary society of the IIT Madras BS programme: email templates, a reading-session archive, the member handbook, the [website](https://sahityika.iitmbs.org) and other tidy things
 - i also write poems and stories as **Random Dreamer**, and one of them grew into a whole [book](#ink-sac)
 - happy to talk about anything, from black holes and parallel universes to java, python and machine learning, a good book, or the weirdest fact you learned this week. the stranger the better 🛸
 
@@ -130,6 +130,7 @@ I'll smile and say, It was worth the wait.
 
 | | project | what it does | built with |
 |:-:|---|---|---|
+| 🛡️ | [**ChainGuard**](https://github.com/sreekarsarma55/_ChainGuard_) | runs Syft, cdxgen, Trivy and Grype on your project, merges what they find, ranks it by EPSS and CISA KEV, and passes or fails your build. a CLI, a Docker image and a GitHub Action. watch it block Log4Shell in [**ChainGuard-demo**](https://github.com/sreekarsarma55/ChainGuard-demo). B.Tech capstone with B. Sanjay Ratna, K. Larish Reddy and S. A. Manaswini, guided by Mrs. V. Jyothi | Python · Docker · GitHub Actions |
 | 🐦 | [**bird-finder**](https://github.com/sreekarsarma55/bird-finder) | upload a recording and it tells you which birds are singing, with timestamps and spectrograms | Python · Streamlit · TensorFlow Lite (BirdNET) |
 | 🧩 | [**Quiz-Master-V2**](https://github.com/sreekarsarma55/Quiz-Master-V2) | a full quiz platform with an admin side, a user side and background jobs | Vue · Flask · Redis · Celery |
 | ⚡ | [**vercel-deploys**](https://github.com/sreekarsarma55/vercel-deploys) | live FastAPI endpoints, including a working MCP server and a plain-English ledger Q&A | Python · FastAPI · Vercel |
@@ -144,9 +145,9 @@ I'll smile and say, It was worth the wait.
 
 | | what's brewing | the gist | depth gauge |
 |:-:|---|---|---|
-| 🏝️ | **personal website** | a small island on the internet for my projects, my writing and this octopus | `▰▰▰▱▱▱▱▱` charting the map |
+| 🏝️ | **octy, the website** | a small island on the internet: projects, hobbies, a poem of the day and a whole ink sac of writing. also a playable sea snake, and a kraken guarding the 404 page | `▰▰▰▰▰▰▱▱` almost ashore |
 | 🕵️ | **steganography tool** | hides secret messages inside ordinary images, in plain sight, the way an octopus hides against a rock | `▰▰▱▱▱▱▱▱` ink still drying |
-| 🛡️ | **ChainGuard** | multi-tool SBOMs, fused vulnerability scans and a policy gate that passes or fails your build | `▰▰▰▰▱▱▱▱` diving... no vulnerability survives this deep |
+| 📜 | **The Lamented Code** | my next novel, in five parts. *before it was a monster, it was mercy. and before mercy, it was love.* | `▰▰▱▱▱▱▱▱` still being written |
 | 🦑 | **& several more** | there's a lot still in the ink sac. no spoilers. | `▱▱▱▱▱▱▱▱` classified |
 
 <details>
@@ -165,7 +166,7 @@ I'll smile and say, It was worth the wait.
 ## 🧰 the toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,vue,flask,fastapi,tensorflow,redis,docker,linux,bash,git,github,githubactions,vercel&perline=9" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,vue,vite,django,flask,fastapi,tensorflow,sqlite,redis,docker,linux,bash,git,github,githubactions,vercel&perline=11" alt="tech stack" />
 </p>
 
 ---
